@@ -23,9 +23,9 @@ h2{font-size:1.25rem;margin:1.8rem 0 .45rem}p{margin:0}
 <h2>3. 読み取りとファイル</h2>
 <p>QRコードやバーコードの形式と値は登録時に保存し、元のURLは自動で開きません。カメラは任意で、映像や選択画像は認識用に保存しません。リンク先のファイルやフォルダを再度開くため、名前、参照情報、読み取り権限を保持することがあります。</p>
 <h2>4. 端末内保存と通知</h2>
-<p>登録情報、予定、完了日時、作業履歴はAndroidのアプリ専用領域に保存し、YAのサーバーに送りません。標準バックアップは無効です。通知設定によってはロック画面に予定名や登録名が表示されます。</p>
+<p>登録情報、予定、完了日時、作業履歴はAndroidのアプリ専用領域に保存し、YAのサーバーに送りません。標準バックアップは無効です。通知設定によってはロック画面に予定名や登録名が表示されます。 作業設定・メモ・実施日時・履歴は予定計算、通知、実績集計のため端末内で扱います。</p>
 <h2>5. Google Playでの購入</h2>
-<p>Google Playが決済を処理します。購入の確認・復元に商品ID、購入トークン、購入状態をGoogle Playとやり取りし、利用権を端末に保存します。登録内容は渡さず、カード番号全体は取得しません。既存の契約はアプリを削除しても解約されません。</p>
+<p>Google Playが買い切りと定期購入の決済を処理します。購入確認、権利管理、重複防止、復元のため商品ID、購入トークン、購入・更新状態等を受け取り、必要な承認を返し、利用権の状態を端末に保存します。登録内容は渡さず、カード番号全体は取得しません。購入の復元では端末内のデータは戻りません。</p>
 <h2>6. <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noreferrer">Google ML Kit</a></h2>
 <p>認識のために画像や結果をGoogleへ送りません。SDKは診断・利用分析のため、端末・アプリ情報、インストール識別子、性能・エラー情報等をHTTPSでGoogleへ送る場合があります。</p>
 <h2>7. 広告と追跡</h2>
@@ -34,6 +34,7 @@ h2{font-size:1.25rem;margin:1.8rem 0 .45rem}p{margin:0}
 <p>リンクやファイルを開くと、外部アプリにURLや参照情報、必要な読み取り権限を渡します。YAは登録内容を販売しません。法令により開示する場合があります。</p>
 <p>本ページはCookieや解析を使いません。GitHub Pagesは安全確保のためIPアドレスを記録します。Google、GitHub、メール・クラウド事業者が国外で処理する場合があります。移転条件や保護措置はYAにお問い合わせください。</p>
 <h2>9. 保存・安全管理・削除・配信終了</h2>
+<p>対象プランでは、月額終了・下位変更だけでは設定や履歴を削除しません。継続利用する登録と作業を選べます。超過分の通知は停止し、保管分も無料で閲覧・削除・書き出しできます。 月額なしで最新1回のみ保存する場合、無料枠の記録を置き換える前に通知し、月額中の履歴は上書きしません。</p>
 <p>登録を削除すると関連する予定・履歴も消えます。端末内の情報は削除まで保持し、アプリデータの消去やアンインストールで消えます。原本、出力済みファイル、Google Playの購入記録は別管理です。</p>
 <p>配信終了だけではデータは消えません。利用できる間に必要な記録を書き出してください。CSV・ZIPは暗号化されず、コピー内容はクリップボードに残る場合があります。保存先や共有先にご注意ください。</p>
 <p>YAは問い合わせのメールアドレス、本文、添付を対応・紛争解決・法令上必要な期間だけ保持し、その後削除します。外部事業者の記録には各社の保存方針が適用されます。</p>
@@ -54,9 +55,9 @@ h2{font-size:1.25rem;margin:1.8rem 0 .45rem}p{margin:0}
 <h2>3. Scanning and files</h2>
 <p>We save QR and barcode formats and values on registration without automatically opening the original URL. Camera access is optional. We do not keep scan frames or selected images for recognition. To reopen linked files or folders we may retain names, references and read permissions.</p>
 <h2>4. Local storage and notifications</h2>
-<p>Entries, tasks, completion times and history stay in private Android app storage and are not sent to a YA server. Standard Android backup is disabled. Notifications may show task and entry names on the lock screen depending on settings.</p>
+<p>Entries, tasks, completion times and history stay in private Android app storage and are not sent to a YA server. Standard Android backup is disabled. Notifications may show task and entry names on the lock screen depending on settings. Task settings, notes, completion times and history are processed locally for scheduling, alerts and statistics.</p>
 <h2>5. Google Play purchases</h2>
-<p>Google Play handles payments. To verify or restore purchases we exchange product IDs, purchase tokens and status with Google Play and store entitlements locally. We do not send entries or receive full card numbers. Uninstalling does not cancel existing subscriptions.</p>
+<p>Google Play processes one-time and subscription payments. To verify purchases, manage access, avoid duplicates and restore purchases, we receive product IDs, purchase tokens and purchase and renewal status, send required acknowledgements and store access status locally. We do not send entries or receive full card numbers. Restoring purchases does not recover local data.</p>
 <h2>6. <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noreferrer">Google ML Kit</a></h2>
 <p>Images and results are not sent to Google for recognition. For diagnostics and usage analysis the SDK may send device and app information, installation identifiers, performance data and errors to Google over HTTPS.</p>
 <h2>7. Ads and tracking</h2>
@@ -65,6 +66,7 @@ h2{font-size:1.25rem;margin:1.8rem 0 .45rem}p{margin:0}
 <p>Opening links or files passes URLs, references and necessary read access to external apps. YA does not sell entries. Disclosure may be required by law.</p>
 <p>This page uses no cookies or analytics. GitHub Pages logs IP addresses for security. Google, GitHub, email and cloud providers may process data abroad. Ask YA about transfer conditions and safeguards.</p>
 <h2>9. Retention, security, deletion and discontinuation</h2>
+<p>Where available: Expiration or downgrade alone does not erase settings or history. Choose entries and tasks to keep active. Excess items stop sending alerts and remain free to view, delete and export. Where only the latest record is kept without a subscription, we warn before replacing a free record and preserve subscription history.</p>
 <p>Deleting an entry removes its tasks and history. Local data remains until deleted, app storage is cleared or the app is uninstalled. Manage originals, exports and Google Play records separately.</p>
 <p>Ending distribution alone does not erase data. Export necessary records while you can. CSV and ZIP files are unencrypted and copied data may remain on the clipboard. Choose storage and recipients carefully.</p>
 <p>YA keeps email addresses, messages and attachments only as needed to answer inquiries, resolve disputes or meet legal obligations, then deletes them. Providers apply their own retention policies.</p>
@@ -85,9 +87,9 @@ h2{font-size:1.25rem;margin:1.8rem 0 .45rem}p{margin:0}
 <h2>3. Lectura y archivos</h2>
 <p>Al registrar un código QR o de barras guardamos su formato y valor sin abrir automáticamente la URL original. La cámara es opcional. No conservamos fotogramas ni imágenes seleccionadas para el reconocimiento. Podemos mantener nombres, referencias y permisos de lectura para volver a abrir archivos o carpetas vinculados.</p>
 <h2>4. Almacenamiento local y notificaciones</h2>
-<p>Los registros, tareas, fechas de finalización e historial se guardan en el espacio privado de la aplicación en Android y no se envían a servidores de YA. La copia de seguridad estándar está desactivada. Según los ajustes, las notificaciones pueden mostrar nombres de tareas y registros en la pantalla de bloqueo.</p>
+<p>Los registros, tareas, fechas de finalización e historial se guardan en el espacio privado de la aplicación en Android y no se envían a servidores de YA. La copia de seguridad estándar está desactivada. Según los ajustes, las notificaciones pueden mostrar nombres de tareas y registros en la pantalla de bloqueo. Los ajustes de tareas, notas, fechas de finalización e historial se procesan localmente para calcular fechas, enviar avisos y elaborar estadísticas.</p>
 <h2>5. Compras en Google Play</h2>
-<p>Google Play procesa los pagos. Para verificar o restaurar compras intercambiamos identificadores de producto, tokens y estados de compra con Google Play y guardamos los derechos de acceso localmente. No enviamos registros ni recibimos números completos de tarjeta. Desinstalar la aplicación no cancela suscripciones vigentes.</p>
+<p>Google Play procesa compras únicas y suscripciones. Para verificar compras, gestionar el acceso, evitar duplicados y restaurar compras recibimos identificadores de producto, tokens y estados de compra y renovación, enviamos las confirmaciones necesarias y guardamos el estado de acceso localmente. No enviamos registros ni recibimos números completos de tarjeta. Restaurar compras no recupera datos locales.</p>
 <h2>6. <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noreferrer">Google ML Kit</a></h2>
 <p>No enviamos imágenes ni resultados a Google para el reconocimiento. Para el diagnóstico y análisis de uso, el SDK puede enviar a Google por HTTPS datos del dispositivo y la aplicación, identificadores de instalación, métricas de rendimiento y errores.</p>
 <h2>7. Publicidad y seguimiento</h2>
@@ -96,6 +98,7 @@ h2{font-size:1.25rem;margin:1.8rem 0 .45rem}p{margin:0}
 <p>Al abrir enlaces o archivos se facilitan a aplicaciones externas las URL, referencias y permisos de lectura necesarios. YA no vende los registros. La ley puede exigir la divulgación de datos.</p>
 <p>Esta página no usa cookies ni herramientas de análisis. GitHub Pages registra direcciones IP por seguridad. Google, GitHub y los proveedores de correo y servicios en la nube pueden tratar datos en otros países. Consulte a YA sobre las condiciones y garantías de las transferencias.</p>
 <h2>9. Conservación, seguridad, eliminación y fin de la distribución</h2>
+<p>Cuando corresponda: El vencimiento o cambio a un nivel inferior no borra por sí solo los ajustes ni el historial. Puede elegir los registros y tareas activos. Los excedentes se conservan sin avisos y pueden consultarse, eliminarse y exportarse gratis. Si sin suscripción solo se conserva la última anotación, avisamos antes de sustituir la gratuita y preservamos el historial de la suscripción.</p>
 <p>Al eliminar un registro se borran sus tareas e historial. Los datos locales se conservan hasta eliminarlos, borrar los datos de la aplicación o desinstalarla. Los originales, las exportaciones y los registros de Google Play se gestionan por separado.</p>
 <p>El fin de la distribución no borra por sí solo los datos. Exporte lo necesario mientras pueda. Los archivos CSV y ZIP no se cifran y las copias pueden quedar en el portapapeles. Elija con cuidado dónde guardar los datos y con quién compartirlos.</p>
 <p>YA conserva direcciones de correo, mensajes y adjuntos solo mientras sea necesario para responder, resolver disputas o cumplir obligaciones legales y después los elimina. Los proveedores aplican sus propias políticas de conservación.</p>
@@ -116,9 +119,9 @@ h2{font-size:1.25rem;margin:1.8rem 0 .45rem}p{margin:0}
 <h2>3. Leitura e arquivos</h2>
 <p>Ao cadastrar códigos QR ou de barras, salvamos o formato e o valor sem abrir automaticamente a URL original. A câmera é opcional. Não guardamos imagens da câmera ou selecionadas para reconhecimento. Podemos manter nomes, referências e permissões de leitura para reabrir arquivos ou pastas vinculados.</p>
 <h2>4. Armazenamento local e notificações</h2>
-<p>Cadastros, tarefas, horários de conclusão e histórico ficam na área privada do aplicativo no Android e não são enviados a servidores de YA. O backup padrão está desativado. Conforme as configurações, as notificações podem mostrar nomes de tarefas e cadastros na tela de bloqueio.</p>
+<p>Cadastros, tarefas, horários de conclusão e histórico ficam na área privada do aplicativo no Android e não são enviados a servidores de YA. O backup padrão está desativado. Conforme as configurações, as notificações podem mostrar nomes de tarefas e cadastros na tela de bloqueio. Configurações de tarefas, notas, datas de conclusão e histórico são processados localmente para calcular prazos, emitir avisos e gerar estatísticas.</p>
 <h2>5. Compras no Google Play</h2>
-<p>O Google Play processa os pagamentos. Para verificar ou restaurar compras, trocamos IDs de produtos, tokens e status de compras com o Google Play e salvamos os direitos de acesso no dispositivo. Não enviamos cadastros nem recebemos números completos de cartão. Desinstalar o aplicativo não cancela assinaturas existentes.</p>
+<p>O Google Play processa compras únicas e assinaturas. Para verificar compras, gerenciar acesso, evitar duplicidade e restaurar compras, recebemos IDs de produtos, tokens e estados de compra e renovação, enviamos as confirmações necessárias e salvamos o estado de acesso localmente. Não enviamos cadastros nem recebemos números completos de cartão. Restaurar compras não recupera dados locais.</p>
 <h2>6. <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noreferrer">Google ML Kit</a></h2>
 <p>Não enviamos imagens ou resultados ao Google para reconhecimento. Para diagnóstico e análise de uso, o SDK pode enviar ao Google por HTTPS dados do dispositivo e do aplicativo, identificadores de instalação, métricas de desempenho e erros.</p>
 <h2>7. Publicidade e rastreamento</h2>
@@ -127,6 +130,7 @@ h2{font-size:1.25rem;margin:1.8rem 0 .45rem}p{margin:0}
 <p>Ao abrir links ou arquivos, o aplicativo fornece a outros apps URLs, referências e permissões de leitura necessárias. YA não vende cadastros. A lei pode exigir a divulgação de dados.</p>
 <p>Esta página não usa cookies nem ferramentas de análise. O GitHub Pages registra endereços IP para segurança. Google, GitHub e provedores de e-mail e nuvem podem tratar dados no exterior. Consulte YA sobre as condições e garantias das transferências.</p>
 <h2>9. Retenção, segurança, exclusão e fim da distribuição</h2>
+<p>Quando aplicável: O fim da assinatura ou a mudança para um plano inferior não apaga por si só configurações ou histórico. Escolha os cadastros e tarefas ativos. Os excedentes ficam sem avisos e podem ser consultados, excluídos e exportados gratuitamente. Quando apenas o último registro é mantido sem assinatura, avisamos antes de substituir o registro gratuito e preservamos o histórico da assinatura.</p>
 <p>Excluir um cadastro apaga suas tarefas e seu histórico. Os dados locais permanecem até você excluí-los, limpar os dados do aplicativo ou desinstalá-lo. Originais, exportações e registros do Google Play são gerenciados separadamente.</p>
 <p>O fim da distribuição por si só não apaga os dados. Exporte o que precisar enquanto puder. Os arquivos CSV e ZIP não são criptografados e cópias podem ficar na área de transferência. Escolha com cuidado onde salvar e com quem compartilhar.</p>
 <p>YA mantém endereços de e-mail, mensagens e anexos apenas pelo tempo necessário para responder, resolver disputas ou cumprir obrigações legais e depois os exclui. Cada provedor aplica sua política de retenção.</p>
@@ -147,9 +151,9 @@ h2{font-size:1.25rem;margin:1.8rem 0 .45rem}p{margin:0}
 <h2>3. Pemindaian dan file</h2>
 <p>Format dan nilai kode QR atau kode batang disimpan saat didaftarkan tanpa membuka URL asli secara otomatis. Kamera bersifat opsional. Kami tidak menyimpan gambar kamera atau gambar yang dipilih untuk pengenalan. Nama, referensi, dan izin baca dapat disimpan agar file atau folder tertaut bisa dibuka kembali.</p>
 <h2>4. Penyimpanan lokal dan notifikasi</h2>
-<p>Entri, tugas, waktu penyelesaian, dan riwayat disimpan di ruang privat aplikasi Android dan tidak dikirim ke server YA. Pencadangan standar dinonaktifkan. Sesuai pengaturan, notifikasi dapat menampilkan nama tugas dan entri di layar kunci.</p>
+<p>Entri, tugas, waktu penyelesaian, dan riwayat disimpan di ruang privat aplikasi Android dan tidak dikirim ke server YA. Pencadangan standar dinonaktifkan. Sesuai pengaturan, notifikasi dapat menampilkan nama tugas dan entri di layar kunci. Pengaturan tugas, catatan, waktu penyelesaian dan riwayat diproses di perangkat untuk menghitung jadwal, memberi notifikasi dan menyusun statistik.</p>
 <h2>5. Pembelian di Google Play</h2>
-<p>Google Play memproses pembayaran. Untuk memverifikasi atau memulihkan pembelian, kami bertukar ID produk, token, dan status pembelian dengan Google Play serta menyimpan hak akses di perangkat. Kami tidak mengirim entri atau menerima nomor kartu lengkap. Menghapus aplikasi tidak membatalkan langganan yang masih berlaku.</p>
+<p>Google Play memproses pembelian sekali bayar dan langganan. Untuk memverifikasi pembelian, mengelola akses, mencegah pembelian ganda dan memulihkan pembelian, kami menerima ID produk, token serta status pembelian dan perpanjangan, mengirim konfirmasi yang diperlukan dan menyimpan status akses di perangkat. Kami tidak mengirim entri atau menerima nomor kartu lengkap. Pemulihan pembelian tidak memulihkan data lokal.</p>
 <h2>6. <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noreferrer">Google ML Kit</a></h2>
 <p>Gambar dan hasil tidak dikirim ke Google untuk pengenalan. Untuk diagnostik dan analisis penggunaan, SDK dapat mengirim informasi perangkat dan aplikasi, ID penginstalan, data kinerja, dan kesalahan ke Google melalui HTTPS.</p>
 <h2>7. Iklan dan pelacakan</h2>
@@ -158,6 +162,7 @@ h2{font-size:1.25rem;margin:1.8rem 0 .45rem}p{margin:0}
 <p>Saat Anda membuka tautan atau file, aplikasi lain menerima URL, referensi, dan izin baca yang diperlukan. YA tidak menjual entri. Hukum dapat mewajibkan pengungkapan data.</p>
 <p>Halaman ini tidak menggunakan cookie atau analitik. GitHub Pages mencatat alamat IP untuk keamanan. Google, GitHub, penyedia email dan layanan cloud dapat memproses data di luar negeri. Hubungi YA mengenai ketentuan transfer dan langkah perlindungan.</p>
 <h2>9. Penyimpanan, keamanan, penghapusan, dan penghentian distribusi</h2>
+<p>Jika tersedia: Berakhirnya langganan atau penurunan paket tidak otomatis menghapus pengaturan atau riwayat. Pilih entri dan tugas yang tetap aktif. Data selebihnya disimpan tanpa notifikasi dan dapat dilihat, dihapus serta diekspor gratis. Jika hanya catatan terakhir disimpan tanpa langganan, kami memberi tahu sebelum mengganti catatan gratis dan menjaga riwayat langganan.</p>
 <p>Menghapus entri juga menghapus tugas dan riwayat terkait. Data lokal tetap ada sampai Anda menghapusnya, mengosongkan data aplikasi, atau menghapus aplikasi. File asli, hasil ekspor, dan catatan Google Play dikelola terpisah.</p>
 <p>Penghentian distribusi tidak otomatis menghapus data. Ekspor data yang diperlukan selagi bisa. File CSV dan ZIP tidak dienkripsi dan salinan dapat tertinggal di papan klip. Pilih tempat penyimpanan dan penerima dengan hati-hati.</p>
 <p>YA menyimpan alamat email, pesan, dan lampiran hanya selama diperlukan untuk menjawab pertanyaan, menyelesaikan sengketa, atau memenuhi kewajiban hukum, lalu menghapusnya. Penyedia menerapkan kebijakan penyimpanan masing-masing.</p>
@@ -178,9 +183,9 @@ h2{font-size:1.25rem;margin:1.8rem 0 .45rem}p{margin:0}
 <h2>3. 扫码和文件</h2>
 <p>登记时保存二维码和条形码的格式及内容，不会自动打开原网址。您可选择是否使用相机。用于识别的相机画面和所选图片不会保存。为再次打开关联文件或文件夹，应用可能保留名称、引用信息及读取权限。</p>
 <h2>4. 本地存储与通知</h2>
-<p>登记项、任务、完成时间及历史记录保存在 Android 应用专用空间，不发送至 YA 的服务器。已停用系统标准备份。根据通知设置，锁屏上可能显示任务名和登记项名称。</p>
+<p>登记项、任务、完成时间及历史记录保存在 Android 应用专用空间，不发送至 YA 的服务器。已停用系统标准备份。根据通知设置，锁屏上可能显示任务名和登记项名称。 任务设置、备注、完成时间和历史记录在设备上用于计算日程、提醒和统计。</p>
 <h2>5. Google Play 购买</h2>
-<p>Google Play 处理付款。为核实或恢复购买，应用与 Google Play 交换商品 ID、购买令牌和购买状态，并在本地保存使用权益。我们不会发送登记内容，也不会收到完整卡号。卸载应用不会取消已有订阅。</p>
+<p>Google Play 处理买断和订阅付款。为核实购买、管理权益、防止重复购买及恢复购买，我们接收商品 ID、购买令牌、购买和续订状态等，发送必要的确认，并在本地保存权益状态。我们不发送登记内容，也不接收完整卡号。恢复购买无法找回本地数据。</p>
 <h2>6. <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noreferrer">Google ML Kit</a></h2>
 <p>我们不会将图片或结果发送给 Google 用于识别。为进行诊断和使用分析，SDK 可能通过 HTTPS 向 Google 发送设备和应用信息、安装标识符、性能和错误数据等。</p>
 <h2>7. 广告和跟踪</h2>
@@ -189,6 +194,7 @@ h2{font-size:1.25rem;margin:1.8rem 0 .45rem}p{margin:0}
 <p>打开链接或文件时，应用向外部应用提供网址、引用信息及必要的读取权限。YA 不出售登记内容，但可能需要依法披露信息。</p>
 <p>本页不使用 Cookie 或分析工具。GitHub Pages 出于安全目的记录 IP 地址。Google、GitHub、邮件及云服务商可能在境外处理数据。有关跨境传输条件和保护措施，请联系 YA。</p>
 <h2>9. 保存、安全、删除和停止分发</h2>
+<p>适用时：订阅到期或降级本身不会删除设置或历史。您可以选择继续使用的登记项和任务。超出上限的数据将停止通知，仍可免费查看、删除和导出。 无订阅时如仅保留最近一次记录，替换免费记录前会提示您，并保留订阅期间的历史。</p>
 <p>删除登记项会一并删除关联任务和历史记录。本地数据会保留至您删除数据、清除应用存储或卸载应用。原始文件、导出文件和 Google Play 记录需另行管理。</p>
 <p>停止分发本身不会清除数据。请在应用仍可用时导出所需记录。CSV 和 ZIP 文件未加密，复制的内容可能留在剪贴板中。请谨慎选择存储位置和分享对象。</p>
 <p>YA 仅在回复咨询、解决争议或履行法定义务所需的期间保留电子邮件地址、正文和附件，之后予以删除。外部服务商按各自的政策保存记录。</p>
